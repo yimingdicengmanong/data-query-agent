@@ -1,5 +1,7 @@
 # 📊 Data Query Agent（AI 问数）
 
+![CI](https://github.com/yimingdicengmanong/data-query-agent/actions/workflows/ci.yml/badge.svg)
+
 基于 **LangGraph + SQLite** 的 Text-to-SQL 数据分析 Agent：
 业务人员用**自然语言问数据**，Agent 自动**生成 SQL → 查询数据库 → 报错自纠错 → 给出分析结论**。
 
